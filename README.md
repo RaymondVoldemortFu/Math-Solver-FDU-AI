@@ -1,5 +1,7 @@
 # Math-Solver-FDU-AI
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 基于通义千问 Qwen3-0.6B 模型微调的小学数学题解答系统，支持对一至六年级题目的自动解题与解析生成。项目结合强化学习（GRPO）进行优化，采用自定义奖励函数引导模型输出更具逻辑性的思维链（Chain-of-Thought）。
 
 ## 项目亮点
@@ -27,3 +29,6 @@
 - 评估：sentence-transformers, matplotlib, tqdm
 - 环境管理：conda + PyTorch 2.x + CUDA
 
+## 许可证
+
+本项目采用 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)。
